@@ -29,24 +29,28 @@ function App() {
       case 'projects':
         return (
           <div className="project-list">
+            <h2 className="sr-only">Projects by Bhumil Patel</h2>
             {projects.map(p => <ProjectCard key={p.id} project={p} />)}
           </div>
         );
       case 'experience':
         return (
           <div className="exp-list">
+            <h2 className="sr-only">Work Experience of Bhumil Patel</h2>
             {experience.map(e => <ExperienceCard key={e.id} experience={e} />)}
           </div>
         );
       case 'achievements':
         return (
           <div className="ach-grid">
+            <h2 className="sr-only">Achievements of Bhumil Patel</h2>
             {achievements.map(a => <AchievementCard key={a.id} achievement={a} />)}
           </div>
         );
       case 'certifications':
         return (
           <div className="cert-grid">
+            <h2 className="sr-only">Certifications of Bhumil Patel</h2>
             {certifications.map(c => <CertificationCard key={c.id} certification={c} />)}
           </div>
         );

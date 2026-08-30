@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhumil-patel-portfolio.bhumilpatel7890.workers.dev/sitemap.xml

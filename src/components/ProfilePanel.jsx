@@ -16,7 +16,7 @@ const ProfilePanel = ({ profile }) => (
         <div className="avatar">
           <img
             src="/avatar.jpg"
-            alt="Bhumil Patel"
+            alt="Bhumil Patel — Software Developer profile photo"
             onError={e => {
               e.target.style.display = 'none';
               e.target.parentElement.textContent = 'BP';
@@ -40,7 +40,7 @@ const ProfilePanel = ({ profile }) => (
 
     <hr className="divider" />
 
-    <p className="section-label">Education</p>
+    <h2 className="section-label">Education</h2>
     <div>
       {profile.education.map((edu, i) => (
         <div className="edu-item" key={i}>
@@ -56,31 +56,31 @@ const ProfilePanel = ({ profile }) => (
 
     <hr className="divider" />
 
-    <p className="section-label">Technical Skills</p>
+    <h2 className="section-label">Technical Skills</h2>
 
     <div className="skill-group">
-      <p className="skill-group-label">Languages</p>
+      <h3 className="skill-group-label">Languages</h3>
       <div className="skill-tags">
         {profile.skills.programming.map(s => <span className="skill-tag" key={s}>{s}</span>)}
       </div>
     </div>
 
     <div className="skill-group">
-      <p className="skill-group-label">Frameworks</p>
+      <h3 className="skill-group-label">Frameworks</h3>
       <div className="skill-tags">
         {profile.skills.frameworks.map(s => <span className="skill-tag" key={s}>{s}</span>)}
       </div>
     </div>
 
     <div className="skill-group">
-      <p className="skill-group-label">Databases</p>
+      <h3 className="skill-group-label">Databases</h3>
       <div className="skill-tags">
         {profile.skills.databases.map(s => <span className="skill-tag" key={s}>{s}</span>)}
       </div>
     </div>
 
     <div className="skill-group">
-      <p className="skill-group-label">Tools</p>
+      <h3 className="skill-group-label">Tools</h3>
       <div className="skill-tags">
         {profile.skills.tools.map(s => <span className="skill-tag" key={s}>{s}</span>)}
       </div>
